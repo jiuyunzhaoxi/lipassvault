@@ -1,0 +1,73 @@
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">Li-Pass Vault</string>
+
+    <!-- 通用文本 -->
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="close">关闭</string>
+    <string name="copy">复制</string>
+    <string name="confirm">确认</string>
+    <string name="login">登录</string>
+    <string name="logout">退出</string>
+    <string name="search">搜索</string>
+    <string name="add">添加</string>
+    <string name="settings">设置</string>
+    <string name="statistics">统计</string>
+    <string name="about">关于</string>
+    <string name="generate_password">生成密码</string>
+
+    <!-- 提示信息 -->
+    <string name="password_empty">请输入密码</string>
+    <string name="password_mismatch">两次密码不一致</string>
+    <string name="password_too_short">密码至少6位</string>
+    <string name="password_incorrect">密码错误</string>
+    <string name="master_password_set">主密码设置成功</string>
+    <string name="account_added">账户添加成功</string>
+    <string name="account_updated">账户已更新</string>
+    <string name="account_deleted">删除成功</string>
+    <string name="required_fields">请填写必填项（带*号）</string>
+    <string name="copied_to_clipboard">已复制到剪贴板</string>
+    <string name="settings_saved">设置已保存</string>
+
+    <!-- 占位符 -->
+    <string name="search_hint">搜索账户...</string>
+    <string name="password_hint">输入主密码</string>
+    <string name="new_password_hint">新密码（至少6位）</string>
+    <string name="confirm_password_hint">确认密码</string>
+    <string name="title_hint">例如：GitHub账户</string>
+    <string name="website_hint">例如：github.com</string>
+    <string name="username_hint">输入用户名或邮箱</string>
+    <string name="password_input_hint">输入密码</string>
+    <string name="category_hint">输入分类</string>
+
+    <!-- 标签 -->
+    <string name="title_label">标题*</string>
+    <string name="website_label">网站</string>
+    <string name="username_label">用户名*</string>
+    <string name="password_label">密码*</string>
+    <string name="category_label">分类</string>
+    <string name="select_category">选择分类</string>
+
+    <!-- 对话框文本 -->
+    <string name="account_details">账户详情</string>
+    <string name="edit_account">编辑账户</string>
+    <string name="delete_account">删除账户</string>
+    <string name="delete_confirm">确定要删除账户 \"%s\" 吗？</string>
+    <string name="logout_confirm">确定要退出登录吗？</string>
+
+    <!-- 分类选项 -->
+    <string name="category_social">社交</string>
+    <string name="category_email">邮箱</string>
+    <string name="category_finance">金融</string>
+    <string name="category_work">工作</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_entertainment">娱乐</string>
+    <string name="category_development">开发</string>
+    <string name="category_gaming">游戏</string>
+    <string name="category_study">学习</string>
+    <string name="category_uncategorized">未分类</string>
+</resources>

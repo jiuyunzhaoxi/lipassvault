@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <!-- 搜索框 -->
+    <EditText
+        android:id="@+id/searchEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        android:background="@android:drawable/editbox_background"
+        android:hint="🔍 搜索账户..."
+        android:padding="12dp"
+        android:layout_alignParentTop="true"
+        android:visibility="gone" /> <!-- 默认隐藏，主页显示 -->
+
+    <!-- 账户列表（主页显示） -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchEditText"
+        android:layout_above="@id/bottomNavigation"
+        android:divider="#E0E0E0"
+        android:dividerHeight="1dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone" /> <!-- 默认隐藏，主页显示 -->
+
+    <!-- Fragment容器（用于添加和设置页面） -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchEditText"
+        android:layout_above="@id/bottomNavigation"
+        android:visibility="gone" />
+
+    <!-- 底部导航栏 -->
+    <include
+        android:id="@+id/bottomNavigation"
+        layout="@layout/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>
